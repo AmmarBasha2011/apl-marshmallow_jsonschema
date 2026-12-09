@@ -1,20 +1,20 @@
 {
-  "name": "marshmallow_jsonschema",
-  "package": "marshmallow-jsonschema",
-  "version": "1.0.0",
-  "title": "مكتبة marshmallow_jsonschema — مكتبة marshmallow_jsonschema للغة APL للغة APL",
-  "description": "مكتبة marshmallow_jsonschema للغة APL. كلمات عربية للغة APL تلف حزمة marshmallow_jsonschema.",
-  "entry": "marshmallow_jsonschema_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "marshmallow-jsonschema"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "marshmallow_jsonschema"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-marshmallow_jsonschema"
+ "name": "marshmallow_jsonschema",
+ "package": "marshmallow-jsonschema",
+ "version": "1.0.0",
+ "title": "مكتبة marshmallow_jsonschema للغة APL",
+ "description": "مكتبة marshmallow_jsonschema للغة APL. كلمات عربية للغة APL تلف حزمة marshmallow_jsonschema.",
+ "entry": "marshmallow_jsonschema_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "marshmallow-jsonschema"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "marshmallow_jsonschema"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-marshmallow_jsonschema"
 }
